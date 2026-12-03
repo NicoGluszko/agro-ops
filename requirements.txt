@@ -1,0 +1,8 @@
+streamlit
+pandas
+requests
+python-dotenv
+psycopg2-binary
+sqlalchemy
+openpyxl
+fpdf2
