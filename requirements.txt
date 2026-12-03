@@ -1,8 +1,8 @@
 streamlit
 pandas
-requests
-python-dotenv
-psycopg2-binary
 sqlalchemy
-openpyxl
+psycopg[binary]
+python-dotenv
+requests
 fpdf2
+openpyxl
