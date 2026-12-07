@@ -5,7 +5,10 @@ Aplicación web orientada a contratistas agrícolas, prestadores de servicios co
 🔗 **Demo en producción:** [Abrir AgroOps en Streamlit Cloud]([https://agro-ops.streamlit.app/])  
 🔐 **Acceso demo:** Usuario `admin` | Contraseña `agro2026`
 
-<!-- Pegá acá 2 capturas de pantalla arrastrándolas desde el editor web de GitHub -->
+<img width="1902" height="1073" alt="Captura de pantalla 2026-12-07 115901" src="https://github.com/user-attachments/assets/d6487824-960d-4859-babf-cc893cc98586" />
+
+<img width="985" height="953" alt="image" src="https://github.com/user-attachments/assets/4641f56e-b1e7-429e-8eda-25bdeb5b7e72" />
+
 
 ---
 
